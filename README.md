@@ -33,7 +33,7 @@ then write up what broke, what changed and what held up at <a href="https://www.
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geekindata/geekindata/main/assets/telemetry-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/geekindata/geekindata/main/assets/telemetry-light.svg"><img src="https://raw.githubusercontent.com/geekindata/geekindata/main/assets/telemetry-dark.svg" alt="Last 365 days: 1,998 contributions on 97 active days, longest streak 36 days, 106 commits, 32 pull requests. Languages: TypeScript 56%, Python 16%, Jupyter Notebook 10%, HTML 5%, JavaScript 3%." width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geekindata/geekindata/main/assets/telemetry-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/geekindata/geekindata/main/assets/telemetry-light.svg"><img src="https://raw.githubusercontent.com/geekindata/geekindata/main/assets/telemetry-dark.svg" alt="Last 365 days: 1,998 contributions on 97 active days, longest streak 37 days, 106 commits, 32 pull requests. Languages: TypeScript 56%, Python 16%, Jupyter Notebook 10%, HTML 5%, JavaScript 3%." width="100%"></picture>
 </p>
 
 <p align="center">
